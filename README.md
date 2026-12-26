@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="ANBARASAN: graphic designer, AI-native app builder, UI/web designer">
+  <img src="./banner.svg" width="100%" alt="ANBARASAN: product designer who ships code, graphic designer, AI-native app builder, UI/web designer">
 </p>
 
 <p align="center">
-  <img src="./neofetch.svg" width="100%" alt="neofetch: Anbarasan, graphic designer and UI/web designer building AI-native applications">
+  <img src="./neofetch.svg" width="100%" alt="neofetch: Anbarasan, product designer who ships code, graphic and UI/web designer building AI-native applications">
 </p>
 
 ### `anbarasan@github:~$ ./skills.sh --list`
