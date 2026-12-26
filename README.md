@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="ANBARASAN: graphic designer, AI-native app builder, UI/web designer">
+</p>
 
-<!--
-**Ashwinanbu-creator/Ashwinanbu-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./neofetch.svg" width="100%" alt="neofetch: Anbarasan, graphic designer and UI/web designer building AI-native applications">
+</p>
 
-Here are some ideas to get you started:
+### `anbarasan@github:~$ ./skills.sh --list`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,html,css,js,java,py" alt="Figma, Photoshop, Illustrator, Premiere Pro, HTML, CSS, JavaScript, Java, Python">
+</p>
+
+### `anbarasan@github:~$ ls ~/projects`
+
+| `~/apps` | |
+| :-- | :-- |
+| **[MultiQuest](https://ashwinanbu-creator.github.io/MultiQuest/)** | A Mac app where Claude and ChatGPT work together on your projects · [`website`](https://ashwinanbu-creator.github.io/MultiQuest/) · [`repo`](https://github.com/Ashwinanbu-creator/MultiQuest) |
+| **[Zpot](https://ashwinanbu-creator.github.io/zpot/)** | Meetings, classes and watch parties next to your calendar, tasks and notes, for Mac and web · [`website`](https://ashwinanbu-creator.github.io/zpot/) · [`code`](https://github.com/Ashwinanbu-creator/zpot) |
+| **Jobly** | A job discovery and apply platform for Tamil Nadu that matches openings to your profile · `private` |
+
+### `anbarasan@github:~$ exit 0`
+
